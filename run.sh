@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+#hii
 # HeartSafe Dating App v2 - Quick Start
 echo "🚀 Starting HeartSafe Dating App v2..."
 echo ""
